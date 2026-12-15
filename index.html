@@ -3,7 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NXT Level Rekeningkunde</title>
+<title>NXT Level Rekeningkunde | Graad 8 – 12 Studiegidse</title>
+<meta name="description" content="Bemeester Rekeningkunde met liefde en tegniek! Koop die NXT Level Rekeningkunde fisiese studiegidse vir Graad 8 en Graad 9 aanlyn. Graad 10–12 binnekort beskikbaar.">
+<meta name="keywords" content="NXT Level Rekeningkunde, Rekeningkunde studiegids, Graad 8 Rekeningkunde, Graad 9 Rekeningkunde, Suid-Afrika skoolboeke">
+
+<!-- Sosiale Media Voorskou (WhatsApp / Facebook / Instagram) -->
+<meta property="og:title" content="NXT Level Rekeningkunde — Kom Leer Liefde en Tegniek!">
+<meta property="og:description" content="Praktiese, visuele Rekeningkunde-studiegidse opgestel deur ervare onderwyseresse en 'n CA. Bestel Graad 8 & 9 nou aanlyn.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="graad8.png">
+
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -26,7 +35,7 @@
 }
 
 body {
-    background: url('Background.png') center/cover fixed no-repeat, #f8fafc;
+    background: url('background.png') center/cover fixed no-repeat, #f8fafc;
     color: #1e293b;
     scroll-behavior: smooth;
     overflow-x: hidden;
@@ -38,7 +47,7 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 18px 6%;
-    background: rgba(0, 43, 61, 0.96);
+    background: rgba(0, 43, 61, 0.97);
     backdrop-filter: blur(10px);
     color: #fff;
     position: sticky;
@@ -55,6 +64,7 @@ body {
     display: flex;
     flex-direction: column;
     text-transform: uppercase;
+    text-decoration: none;
 }
 
 .logo small {
@@ -158,8 +168,8 @@ body {
 
 /* Hero Seksie */
 .hero {
-    background: linear-gradient(135deg, rgba(0, 43, 61, 0.92), rgba(0, 20, 30, 0.88)), url('Background.png') center/cover no-repeat;
-    padding: 100px 6%;
+    background: linear-gradient(135deg, rgba(0, 43, 61, 0.92), rgba(0, 20, 30, 0.88)), url('background.png') center/cover no-repeat;
+    padding: 95px 6%;
     color: white;
     display: flex;
     align-items: center;
@@ -167,7 +177,7 @@ body {
     flex-wrap: wrap;
     gap: 50px;
     position: relative;
-    min-height: 560px;
+    min-height: 550px;
 }
 
 .hero-content {
@@ -280,6 +290,51 @@ body {
 .hero-book-preview.b4 { left: 47%; transform: rotate(6deg) translateY(15px); z-index: 4; }
 .hero-book-preview.b5 { left: 62%; transform: rotate(12deg) translateY(30px); z-index: 5; }
 
+/* Hoe-Dit-Werk Vertrouensbalk */
+.steps-strip {
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 25px 6%;
+}
+
+.steps-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.step-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 8px;
+}
+
+.step-number {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--primary-blue);
+    color: var(--accent-gold);
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.step-box p {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #334155;
+    text-align: left;
+}
+
 /* Seksie Titels */
 .section-title {
     text-align: center;
@@ -327,15 +382,15 @@ body {
 
 /* Kaart Ontwerp */
 .card {
-    background: rgba(255, 255, 255, 0.95);
+    background: rgba(255, 255, 255, 0.96);
     border-radius: 16px;
     overflow: hidden;
     box-shadow: var(--card-shadow);
     display: flex;
     flex-direction: column;
     transition: all 0.3s ease;
-    border: 1px solid rgba(226, 232, 240, 0.8);
-    backdrop-filter: blur(5px);
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    position: relative;
 }
 
 .card:hover {
@@ -343,13 +398,50 @@ body {
     box-shadow: 0 20px 40px rgba(0, 43, 61, 0.12);
 }
 
+.card-img-wrapper {
+    position: relative;
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #f1f5f9;
+}
+
 .card-book-img {
     width: 100%;
     height: 260px;
     object-fit: contain;
-    background-color: #ffffff;
     padding: 15px;
-    border-bottom: 1px solid #f1f5f9;
+    display: block;
+}
+
+/* Binnekort Beskikbaar (Coming Soon) Styl */
+.card.coming-soon {
+    border: 1px solid #e2e8f0;
+}
+
+.card.coming-soon:hover {
+    transform: translateY(-3px);
+}
+
+.card.coming-soon .card-book-img {
+    opacity: 0.72;
+    filter: grayscale(20%);
+}
+
+.coming-soon-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: var(--primary-blue);
+    color: var(--accent-gold);
+    border: 1px solid var(--accent-gold);
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 5px 12px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 2;
 }
 
 .card-body {
@@ -368,29 +460,37 @@ body {
 }
 
 .card-body .price {
-    font-size: 1.25rem;
+    font-size: 1.3rem;
     color: var(--primary-blue);
     font-weight: 800;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
-.format-select {
+.card-body .price.tba {
+    font-size: 1rem;
+    color: #64748b;
+    font-weight: 700;
+}
+
+/* Skoon Etiket vir Fisiese Boek (Geen onnodige dropdown) */
+.format-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
     width: 100%;
-    padding: 12px;
+    padding: 10px;
     border-radius: 8px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #e2e8f0;
     background-color: #f8fafc;
-    font-size: 0.85rem;
-    font-weight: 600;
+    font-size: 0.82rem;
+    font-weight: 700;
     color: #334155;
     margin-bottom: 18px;
-    outline: none;
-    cursor: pointer;
-    transition: border 0.3s;
 }
 
-.format-select:focus {
-    border-color: var(--accent-gold);
+.format-badge i {
+    color: var(--accent-gold);
 }
 
 /* Kaart Knoppies */
@@ -431,10 +531,18 @@ body {
     background: #001f2c;
 }
 
+.btn-disabled {
+    width: 100%;
+    background: #e2e8f0;
+    color: #64748b;
+    border: 1px solid #cbd5e1;
+    cursor: not-allowed !important;
+}
+
 /* Oor Ons Seksie */
 .about-section {
     padding: 80px 6%;
-    background: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.94);
     backdrop-filter: blur(5px);
 }
 
@@ -466,7 +574,7 @@ body {
 .contact-container {
     max-width: 950px;
     margin: 0 auto;
-    background: rgba(255, 255, 255, 0.95);
+    background: rgba(255, 255, 255, 0.96);
     padding: 50px 40px;
     border-radius: 20px;
     box-shadow: var(--card-shadow);
@@ -599,6 +707,31 @@ body {
     transform: translateY(-2px);
 }
 
+/* Terug na bo knoppie */
+.back-to-top {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--primary-blue);
+    color: var(--accent-gold);
+    border: 2px solid var(--accent-gold);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    cursor: pointer;
+    z-index: 999;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s;
+}
+
+.back-to-top:hover {
+    transform: translateY(-3px);
+}
+
 /* Footer */
 .footer {
     background: var(--primary-blue);
@@ -707,6 +840,9 @@ body {
     .hero-book-preview { width: 60px; position: static; transform: none !important; margin: -5px; }
     .hero-book-preview.b3 { width: 70px; z-index: 10; }
     
+    .steps-strip { padding: 18px 4%; }
+    .step-box { justify-content: flex-start; }
+
     /* PRODUK-ROOSTER OP FOON: 2 KOLOMME LANGS MEKAAR */
     .products {
         padding: 0 3% 40px 3%;
@@ -723,6 +859,13 @@ body {
         padding: 8px;
     }
 
+    .coming-soon-badge {
+        top: 8px;
+        right: 8px;
+        font-size: 0.62rem;
+        padding: 4px 8px;
+    }
+
     .card-body {
         padding: 12px 8px;
     }
@@ -737,9 +880,9 @@ body {
         margin-bottom: 8px;
     }
 
-    .format-select {
-        padding: 6px;
-        font-size: 0.72rem;
+    .format-badge {
+        padding: 6px 4px;
+        font-size: 0.7rem;
         margin-bottom: 10px;
     }
 
@@ -753,7 +896,7 @@ body {
         font-size: 0.72rem;
     }
 
-    /* KONTAK-ROOSTER OP FOON: 2 KOLOMME LANGS MEKAAR */
+    /* KONTAK-ROOSTER OP FOON */
     .contact-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 10px;
@@ -773,7 +916,7 @@ body {
     }
 
     .contact-card p {
-        font-size: 0.78rem;
+        font-size: 0.75rem;
     }
 
     .about-container { text-align: center; }
@@ -784,20 +927,20 @@ body {
 <body>
 
 <nav class="navbar">
-    <div class="logo">
+    <a href="#tuis" class="logo">
         NXT LEVEL
         <small>Rekeningkunde</small>
-    </div>
+    </a>
     
     <div class="hamburger" onclick="toggleMobileMenu()">
         <i class="fas fa-bars"></i>
     </div>
 
     <ul class="nav-menu" id="navMenu">
-        <li><a href="#tuis" class="active">Tuis</a></li>
-        <li><a href="#winkel">Winkel</a></li>
-        <li><a href="#oor-ons">Oor Ons</a></li>
-        <li><a href="#kontak">Kontak</a></li>
+        <li><a href="#tuis" class="active" onclick="closeMobileMenu()">Tuis</a></li>
+        <li><a href="#winkel" onclick="closeMobileMenu()">Winkel</a></li>
+        <li><a href="#oor-ons" onclick="closeMobileMenu()">Oor Ons</a></li>
+        <li><a href="#kontak" onclick="closeMobileMenu()">Kontak</a></li>
     </ul>
     
     <div class="nav-icons">
@@ -835,21 +978,39 @@ body {
     </div>
 </section>
 
+<!-- Hoe dit werk balk -->
+<div class="steps-strip">
+    <div class="steps-container">
+        <div class="step-box">
+            <span class="step-number">1</span>
+            <p>Kies jou graad en voeg die fisiese boek by jou mandjie.</p>
+        </div>
+        <div class="step-box">
+            <span class="step-number">2</span>
+            <p>Stuur jou bestelling direk deur na ons op WhatsApp.</p>
+        </div>
+        <div class="step-box">
+            <span class="step-number">3</span>
+            <p>Betaal veilig per EFT en ontvang jou boek landwyd.</p>
+        </div>
+    </div>
+</div>
+
 <section id="winkel" class="products">
     <h2 class="section-title">KIES JOU GRAAD</h2>
     
     <div class="product-grid" id="productGrid">
         <div class="no-results" id="noResultsMessage">Geen boeke gevind vir daardie soektog nie.</div>
         
-        <!-- Graad 8 Card -->
-        <div class="card gr8" data-id="gr8" data-title="Graad 8 Rekeningkunde">
-            <img src="graad8.png" class="card-book-img" alt="Graad 8 Rekeningkunde">
+        <!-- Graad 8 Card (Beskikbaar) -->
+        <div class="card gr8" data-id="gr8" data-title="Graad 8 Rekeningkunde" data-price="250.00">
+            <div class="card-img-wrapper">
+                <img src="graad8.png" class="card-book-img" alt="Graad 8 Rekeningkunde">
+            </div>
             <div class="card-body">
                 <h3>Graad 8 Rekeningkunde</h3>
                 <div class="price">R250.00</div>
-                <select class="format-select" onchange="handleFormatChange(this)">
-                    <option value="Fisiese Boek" data-price="250.00">Fisiese Boek — R250.00</option>
-                </select>
+                <div class="format-badge"><i class="fas fa-book"></i> Fisiese Boek</div>
                 <div class="card-buttons">
                     <button class="btn-buy" onclick="buyNow(this)">Koop Nou</button>
                     <button class="btn-cart" onclick="addToCart(this)"><i class="fas fa-cart-plus"></i> Voeg By</button>
@@ -857,15 +1018,15 @@ body {
             </div>
         </div>
 
-        <!-- Graad 9 Card -->
-        <div class="card gr9" data-id="gr9" data-title="Graad 9 Rekeningkunde">
-            <img src="graad9.png" class="card-book-img" alt="Graad 9 Rekeningkunde">
+        <!-- Graad 9 Card (Beskikbaar) -->
+        <div class="card gr9" data-id="gr9" data-title="Graad 9 Rekeningkunde" data-price="250.00">
+            <div class="card-img-wrapper">
+                <img src="graad9.png" class="card-book-img" alt="Graad 9 Rekeningkunde">
+            </div>
             <div class="card-body">
                 <h3>Graad 9 Rekeningkunde</h3>
                 <div class="price">R250.00</div>
-                <select class="format-select" onchange="handleFormatChange(this)">
-                    <option value="Fisiese Boek" data-price="250.00">Fisiese Boek — R250.00</option>
-                </select>
+                <div class="format-badge"><i class="fas fa-book"></i> Fisiese Boek</div>
                 <div class="card-buttons">
                     <button class="btn-buy" onclick="buyNow(this)">Koop Nou</button>
                     <button class="btn-cart" onclick="addToCart(this)"><i class="fas fa-cart-plus"></i> Voeg By</button>
@@ -873,50 +1034,50 @@ body {
             </div>
         </div>
 
-        <!-- Graad 10 Card -->
-        <div class="card gr10" data-id="gr10" data-title="Graad 10 Rekeningkunde">
-            <img src="graad10.png" class="card-book-img" alt="Graad 10 Rekeningkunde">
+        <!-- Graad 10 Card (Binnekort Beskikbaar) -->
+        <div class="card gr10 coming-soon" data-id="gr10" data-title="Graad 10 Rekeningkunde">
+            <div class="card-img-wrapper">
+                <span class="coming-soon-badge">Binnekort Beskikbaar</span>
+                <img src="graad10.png" class="card-book-img" alt="Graad 10 Rekeningkunde">
+            </div>
             <div class="card-body">
                 <h3>Graad 10 Rekeningkunde</h3>
-                <div class="price">R250.00</div>
-                <select class="format-select" onchange="handleFormatChange(this)">
-                    <option value="Fisiese Boek" data-price="250.00">Fisiese Boek — R250.00</option>
-                </select>
+                <div class="price tba">Binnekort Beskikbaar</div>
+                <div class="format-badge"><i class="fas fa-clock"></i> Fisiese Boek</div>
                 <div class="card-buttons">
-                    <button class="btn-buy" onclick="buyNow(this)">Koop Nou</button>
-                    <button class="btn-cart" onclick="addToCart(this)"><i class="fas fa-cart-plus"></i> Voeg By</button>
+                    <button class="btn-disabled" disabled>Nog Nie Beskikbaar</button>
                 </div>
             </div>
         </div>
 
-        <!-- Graad 11 Card -->
-        <div class="card gr11" data-id="gr11" data-title="Graad 11 Rekeningkunde">
-            <img src="graad11.png" class="card-book-img" alt="Graad 11 Rekeningkunde">
+        <!-- Graad 11 Card (Binnekort Beskikbaar) -->
+        <div class="card gr11 coming-soon" data-id="gr11" data-title="Graad 11 Rekeningkunde">
+            <div class="card-img-wrapper">
+                <span class="coming-soon-badge">Binnekort Beskikbaar</span>
+                <img src="graad11.png" class="card-book-img" alt="Graad 11 Rekeningkunde">
+            </div>
             <div class="card-body">
                 <h3>Graad 11 Rekeningkunde</h3>
-                <div class="price">R250.00</div>
-                <select class="format-select" onchange="handleFormatChange(this)">
-                    <option value="Fisiese Boek" data-price="250.00">Fisiese Boek — R250.00</option>
-                </select>
+                <div class="price tba">Binnekort Beskikbaar</div>
+                <div class="format-badge"><i class="fas fa-clock"></i> Fisiese Boek</div>
                 <div class="card-buttons">
-                    <button class="btn-buy" onclick="buyNow(this)">Koop Nou</button>
-                    <button class="btn-cart" onclick="addToCart(this)"><i class="fas fa-cart-plus"></i> Voeg By</button>
+                    <button class="btn-disabled" disabled>Nog Nie Beskikbaar</button>
                 </div>
             </div>
         </div>
 
-        <!-- Graad 12 Card -->
-        <div class="card gr12" data-id="gr12" data-title="Graad 12 Rekeningkunde">
-            <img src="graad12.png" class="card-book-img" alt="Graad 12 Rekeningkunde">
+        <!-- Graad 12 Card (Binnekort Beskikbaar) -->
+        <div class="card gr12 coming-soon" data-id="gr12" data-title="Graad 12 Rekeningkunde">
+            <div class="card-img-wrapper">
+                <span class="coming-soon-badge">Binnekort Beskikbaar</span>
+                <img src="graad12.png" class="card-book-img" alt="Graad 12 Rekeningkunde">
+            </div>
             <div class="card-body">
                 <h3>Graad 12 Rekeningkunde</h3>
-                <div class="price">R250.00</div>
-                <select class="format-select" onchange="handleFormatChange(this)">
-                    <option value="Fisiese Boek" data-price="250.00">Fisiese Boek — R250.00</option>
-                </select>
+                <div class="price tba">Binnekort Beskikbaar</div>
+                <div class="format-badge"><i class="fas fa-clock"></i> Fisiese Boek</div>
                 <div class="card-buttons">
-                    <button class="btn-buy" onclick="buyNow(this)">Koop Nou</button>
-                    <button class="btn-cart" onclick="addToCart(this)"><i class="fas fa-cart-plus"></i> Voeg By</button>
+                    <button class="btn-disabled" disabled>Nog Nie Beskikbaar</button>
                 </div>
             </div>
         </div>
@@ -1007,6 +1168,10 @@ body {
     </div>
 </div>
 
+<button id="backToTop" class="back-to-top" onclick="scrollToTop()" title="Terug na bo">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
 <footer class="footer">
     <div class="features-bar">
         <div class="feature-item"><i class="fas fa-shield-alt"></i><div class="feature-text"><strong>Veilige Betaling</strong><span>EFT besonderhede via WhatsApp</span></div></div>
@@ -1015,9 +1180,8 @@ body {
     </div>
     <div class="footer-bottom">
         <div class="social-icons">
-            <a href="#"><i class="fab fa-facebook-f"></i></a>
-            <a href="https://www.instagram.com/nxtlevelrek?lqvp=djBmeGJnN3B1ZTF2" target="_blank"><i class="fab fa-instagram"></i></a>
-            <a href="https://wa.me/27711764726?text=Hallo%20NXT%20Level%20Rekeningkunde,%20ek%20stel%20belang%20in%20die%20boeke." target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/nxtlevelrek?lqvp=djBmeGJnN3B1ZTF2" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/27711764726?text=Hallo%20NXT%20Level%20Rekeningkunde,%20ek%20stel%20belang%20in%20die%20boeke." target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
         </div>
         <div>
             <p>&copy; 2026 NXT Level Rekeningkunde. Alle regte voorbehou.</p>
@@ -1033,12 +1197,18 @@ function toggleMobileMenu() {
     document.getElementById('navMenu').classList.toggle('active');
 }
 
+function closeMobileMenu() {
+    document.getElementById('navMenu').classList.remove('active');
+}
+
 window.onload = function() {
     loadProfileData();
+    loadCartData();
 };
 
 const sections = document.querySelectorAll('section, .hero');
 const navLinks = document.querySelectorAll('.nav-menu li a');
+const backToTopBtn = document.getElementById('backToTop');
 
 window.addEventListener('scroll', () => {
     let currentSection = 'tuis';
@@ -1054,7 +1224,17 @@ window.addEventListener('scroll', () => {
             link.classList.add('active');
         }
     });
+
+    if (window.scrollY > 400) {
+        backToTopBtn.style.display = 'flex';
+    } else {
+        backToTopBtn.style.display = 'none';
+    }
 });
+
+function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
 
 function toggleSearch() {
     const container = document.getElementById('searchContainer');
@@ -1084,15 +1264,21 @@ function filterProducts() {
     noResults.style.display = visibleCount === 0 ? 'block' : 'none';
 }
 
-function handleFormatChange(selectElement) {
-    const card = selectElement.closest('.card');
-    const priceDisplay = card.querySelector('.price');
-    const selectedOption = selectElement.options[selectElement.selectedIndex];
-    const newPrice = selectedOption.getAttribute('data-price');
-    priceDisplay.innerText = `R${newPrice}`;
+let cart = [];
+
+function saveCartData() {
+    localStorage.setItem('nxtLevelCart', JSON.stringify(cart));
 }
 
-let cart = [];
+function loadCartData() {
+    const savedCart = localStorage.getItem('nxtLevelCart');
+    if (savedCart) {
+        cart = JSON.parse(savedCart);
+    }
+    updateCartBadge();
+    renderCart();
+}
+
 function updateCartBadge() {
     const totalItems = cart.reduce((total, item) => total + item.quantity, 0);
     document.querySelector('.cart-badge').innerText = totalItems;
@@ -1102,9 +1288,8 @@ function addToCart(buttonElement) {
     const card = buttonElement.closest('.card');
     const id = card.getAttribute('data-id');
     const title = card.getAttribute('data-title');
-    const select = card.querySelector('.format-select');
-    const format = select.value;
-    const price = parseFloat(select.options[select.selectedIndex].getAttribute('data-price'));
+    const format = "Fisiese Boek";
+    const price = parseFloat(card.getAttribute('data-price'));
     const cartItemId = `${id}-${format}`;
     const existingItem = cart.find(item => item.cartItemId === cartItemId);
     
@@ -1113,6 +1298,7 @@ function addToCart(buttonElement) {
     } else {
         cart.push({ cartItemId, title, format, price, quantity: 1 });
     }
+    saveCartData();
     updateCartBadge();
     renderCart();
     
@@ -1129,6 +1315,7 @@ function buyNow(buttonElement) {
 
 function removeFromCart(cartItemId) {
     cart = cart.filter(item => item.cartItemId !== cartItemId);
+    saveCartData();
     updateCartBadge();
     renderCart();
 }
